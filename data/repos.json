@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T19:11:39.495533+00:00",
-  "total": 56,
+  "generated_at": "2026-12-12T17:53:14.823752+00:00",
+  "total": 57,
   "repos": [
     {
       "name": "arrotation",
@@ -89,6 +89,14 @@
       "repo_url": "https://github.com/Giorgiogoldoni/core-backtest",
       "has_pages": true,
       "updated_at": "2026-11-01T10:39:59Z"
+    },
+    {
+      "name": "DCRCHATREPOSITORY",
+      "description": "Strategia contrarian",
+      "url": "https://giorgiogoldoni.github.io/DCRCHATREPOSITORY/",
+      "repo_url": "https://github.com/Giorgiogoldoni/DCRCHATREPOSITORY",
+      "has_pages": false,
+      "updated_at": "2026-12-12T00:18:49Z"
     },
     {
       "name": "etp",
