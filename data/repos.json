@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:13:30.399749+00:00",
-  "total": 57,
+  "generated_at": "2026-12-14T18:49:14.713933+00:00",
+  "total": 58,
   "repos": [
     {
       "name": "arrotation",
@@ -241,6 +241,14 @@
       "repo_url": "https://github.com/Giorgiogoldoni/portafoglio",
       "has_pages": true,
       "updated_at": "2026-11-11T23:53:12Z"
+    },
+    {
+      "name": "PREDICTORCHATGPT",
+      "description": "Analisi grafica futura ",
+      "url": "https://giorgiogoldoni.github.io/PREDICTORCHATGPT/",
+      "repo_url": "https://github.com/Giorgiogoldoni/PREDICTORCHATGPT",
+      "has_pages": true,
+      "updated_at": "2026-12-14T15:13:44Z"
     },
     {
       "name": "radar-eventicf",
