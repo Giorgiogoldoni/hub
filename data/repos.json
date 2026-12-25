@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T09:58:35.612160+00:00",
-  "total": 58,
+  "generated_at": "2026-12-25T10:02:11.361982+00:00",
+  "total": 59,
   "repos": [
     {
       "name": "arrotation",
@@ -177,6 +177,14 @@
       "repo_url": "https://github.com/Giorgiogoldoni/iwvl",
       "has_pages": true,
       "updated_at": "2026-11-12T14:57:14Z"
+    },
+    {
+      "name": "KAMACLOUDELASTIC",
+      "description": "nuovo metodo kama cloude",
+      "url": "https://giorgiogoldoni.github.io/KAMACLOUDELASTIC/",
+      "repo_url": "https://github.com/Giorgiogoldoni/KAMACLOUDELASTIC",
+      "has_pages": true,
+      "updated_at": "2026-12-24T20:20:17Z"
     },
     {
       "name": "LGIM",
