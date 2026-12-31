@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T10:26:42.233289+00:00",
-  "total": 59,
+  "generated_at": "2026-12-31T10:25:45.174579+00:00",
+  "total": 60,
   "repos": [
     {
       "name": "arrotation",
@@ -145,6 +145,14 @@
       "repo_url": "https://github.com/Giorgiogoldoni/hub",
       "has_pages": true,
       "updated_at": "2026-11-12T11:47:41Z"
+    },
+    {
+      "name": "ILMANENCUBECHATGPT",
+      "description": "Cubo di ilmanen",
+      "url": "https://giorgiogoldoni.github.io/ILMANENCUBECHATGPT/",
+      "repo_url": "https://github.com/Giorgiogoldoni/ILMANENCUBECHATGPT",
+      "has_pages": false,
+      "updated_at": "2026-12-31T09:53:06Z"
     },
     {
       "name": "investing",
